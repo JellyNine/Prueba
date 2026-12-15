@@ -1,0 +1,450 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- ESTILOS NORMALES  --- */
+body {
+  background-color: #f8f5ec; 
+  background-image: url();
+  color: #2b2b2b;
+  margin: 0;
+  padding: 0;
+}
+
+.site-header {
+  height: 120px;
+}
+.logo {
+  max-height: 80px;
+}
+.decoracion {
+  width: 200px; 
+}
+
+.fredoka {
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.concert-one-regular {
+  font-family: "Concert One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.site-header {
+  background-image: url('../IMG/Wood-center.png');
+  background-size: cover;
+  background-position: center;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+  z-index: 10;
+}
+
+.logo {
+  max-height: 100px;           
+  position: relative;
+  bottom: 0px;
+  border-color: #ffff;
+  border-width: 100px;
+  z-index: 2;                  
+}
+
+/* hojas*/
+.decoracion {
+  position: absolute;
+  width: 350px;                
+  height: auto;
+  pointer-events: none;       
+}
+
+/* HI */
+.hoja-izq {
+  bottom: -128px;              
+  left: -43px;   
+}
+
+/*HD*/
+.hoja-der {
+  right: -43px;                   
+  bottom: -128px;             
+}_
+
+.body {
+  background-color: #fee9cd;
+  
+}
+
+.hero {
+  background-image: url(../IMG/Banner-hero.png); 
+  background-size: cover;
+  background-position: center;
+  
+  min-height: 530px; 
+  display: flex;
+  align-items: center;
+  
+  padding-left: 9%;
+  padding-right: 5%;
+  
+  position: relative;
+  color: white; 
+}
+
+h1 {
+  font-family: 'FuenteViZoo', sans-serif;
+  font-size: 288%;
+  margin-bottom: 2px;
+}
+
+h2 {
+  font-family: 'FuenteViZoo', sans-serif;
+  font-size: 189%;
+}
+
+.hero-contenido {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.btn-aventura {
+  position: static;         
+  align-self: center;       
+  margin-top: 25px;         
+  
+  /* Tus demás estilos del botón */
+  padding: 14px 28px;
+  background-color: #ffd159;
+  color: #725303;
+  text-decoration: none;
+  font-family: "Concert One", sans-serif;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.lianas-anas-hero {
+  position: absolute;
+  left: 0;
+  bottom: -12%;          
+  width: 100%;            
+  height: auto;           
+  pointer-events: none;  
+  z-index: 5;           
+}
+
+main {
+  padding-top: 110px;       
+  padding-bottom: 60px;
+  padding-left: 8%;
+  padding-right: 8%;
+  text-align: center;      
+}
+
+.p-center-text {
+  font-family: 'FuenteViZoo', sans-serif;
+  max-width: 780px;         
+  margin: 0 auto 35px auto; 
+  font-size: 1.15rem;
+  line-height: 1.6;  
+  margin-bottom: 50px;            
+}
+
+.title-center {
+  font-family: 'FuenteViZoo', sans-serif;
+  margin-bottom: 60px;
+  color: #3d240c;
+}
+
+
+  /* Tarjetas */
+
+  /* Contebnedor */
+.grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;                
+  max-width: 1000px;        
+  margin: 0 auto;           
+  padding: 20px 0;
+}
+
+/* Ficha */
+.ficha-animal {
+  position: relative;      
+  display: block;
+  text-decoration: none;
+  border-radius: 20px;
+  transition: transform 0.25s ease;
+}
+
+.ficha-animal:hover {
+  transform: translateY(-8px) scale(1.03); 
+}
+
+/* Foto Animal */
+.foto-animal {
+  width: 100%;
+  height: 380px;           
+  object-fit: cover;       
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  display: block;
+}
+
+/* Cartel de nombre */
+.cartel-nombre {
+  position: absolute;
+  top: -15px;              
+  left: -20px;              
+  width: 160px;             
+  transform: rotate(-5deg); 
+  z-index: 2;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-cartel {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cartel-nombre span {
+  position: absolute;
+  font-family: "Concert One", sans-serif;
+  color: #fdd98b;
+  width: 100%;
+  
+  font-size: 1.65rem;
+  text-align: center;
+  
+
+   -webkit-text-stroke: 6.7px #a9752f;
+  paint-order: stroke fill;        
+
+  /* 2. Ajuste de inclinación y centrado */
+  transform: rotate(-4deg) translate(3px, 0px);
+}
+
+
+.site-footer {
+  background-color: #6b4423; 
+  padding: 55px 10% 35px 10%; 
+  margin-top: 90px;
+  color: #ffffff;
+  text-align: left;        
+  position: relative;
+  overflow: visible;
+}
+
+/* Liana justo en la línea superior del footer */
+.hojas-footer {
+  position: absolute;
+  left: 0;
+  top: -70px;              
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.footer-contenido {
+  position: relative;
+  z-index: 6;
+}
+
+.footer-titulo {
+  font-family: 'FuenteViZoo', sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.footer-correo {
+  font-family: 'FuenteViZoo', sans-serif;
+  font-size: 1rem;
+  margin-bottom: 20px;      
+}
+
+.footer-copy {
+  font-family: 'FuenteViZoo', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* --- AJUSTES PARA TABLET  --- */
+/* =========================================
+   ADAPTACIÓN PARA TABLET Y MÓVIL (<= 768px)
+   ========================================= */
+@media (max-width: 768px) {
+
+  .site-header {
+    height: 90px;
+  }
+
+  .logo {
+    scale: 1.5;
+  }
+
+  .decoracion {
+    width: 265px; 
+  }
+
+  .hoja-izq {
+    left: -35px;
+    top: -22px;
+  }
+
+  .hoja-der {
+    right: -35px;
+    top: -22px;
+  }
+
+  .hero {
+    min-height: 380px;
+    padding: 40px 6%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(../IMG/Banner-hero.png);
+    background-position: 70% center;
+  }
+
+  .hero-contenido {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .hero h2 {
+    font-size: 1.25rem;
+  }
+
+  .btn-aventura {
+    font-size: 1.05rem;
+    padding: 12px 22px;
+  }
+
+  .lianas-anas-hero {
+    bottom: -20px; 
+    scale: 1.8;
+  }
+
+  
+  main {
+    padding-top: 60px; 
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .p-center-text {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+
+  .title-center {
+    font-size: 1.5rem;
+    margin-bottom: 45px;
+  }
+
+  .grid-tarjetas {
+    gap: 40px;
+  }
+
+  .foto-animal {
+    height: 360px; 
+  }
+
+  .cartel-nombre {
+    width: 140px;
+    left: -10px;
+  }
+
+  .cartel-nombre span {
+    font-size: 1.35rem;
+    -webkit-text-stroke: 5px #a9752f;
+  }
+
+  /* 4. Footer */
+  .site-footer {
+    margin-top: 60px;
+    padding: 40px 8% 25px 8%;
+  }
+
+  .hojas-footer {
+    top: -25px;
+    scale: 1.8;
+  }
+}
+
+  /* CELU */
+
+@media (max-width: 600px) {
+.site-header {
+    max-height: 65px;
+  }
+
+  .hojas-hero {
+    bottom: -12px; 
+  }
+
+ .logo {
+    scale: 1.0;
+  }
+
+  .decoracion {
+    width: 167px;
+  }
+  .hoja-izq {
+    left: -20px;
+    top: -20px;
+  }
+  .hoja-der {
+    right: -20px;
+    top: -15px;
+  }
+
+  .hero-contenido {
+    padding-top: 60px;
+  }
+
+   .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero h2 {
+    font-size: 1.15rem;
+  }
+
+  .btn-aventura {
+    font-size: 1.05rem;
+    padding: 12px 22px;
+  }
+
+  .lianas-anas-hero {
+    scale: 2.2;
+    bottom: -10px; 
+  }
+
+  .hojas-footer {
+    scale: 2.2;
+    padding-top: 5px; 
+  }
+  
+}
